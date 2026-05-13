@@ -1,0 +1,12 @@
+{
+  "tasks": [
+    { "id": "1", "title": "Créer le Header", "done": false, "priority": "haute" },
+    { "id": "2", "title": "Configurer React Router", "done": true, "priority": "haute" },
+    { "id": "3", "title": "Ajouter le dark mode", "done": false, "priority": "basse" },
+    { "id": "4", "title": "Écrire les tests", "done": false, "priority": "moyenne" },
+    { "id": "5", "title": "Déployer sur Vercel", "done": false, "priority": "haute" }
+  ],
+  "users": [
+    { "id": "1", "email": "admin@todo.com", "password": "admin123", "name": "Admin" }
+  ]
+}
